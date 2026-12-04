@@ -1,8 +1,4 @@
-# Hola, soy Santiago Echeverri
-
----
-
-## Proyectos destacados
+# Proyectos destacados
 
 ### [FARMAIA – CRM para farmacias](https://github.com/Tiago013/CRMFARMACIA) · [Demo](https://crmfarmacia.vercel.app)
 CRM y punto de venta para droguerías en Colombia: pacientes, inventario por vencimiento (FEFO), ventas, compras, proveedores, facturación, cierre de caja y analítica. Incluye un motor de IA que procesa el histórico de ventas para pronosticar la demanda, con frontend, backend y servicios de IA separados.
