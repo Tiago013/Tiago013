@@ -1,11 +1,5 @@
 # Hola, soy Santiago Echeverri
 
-**Estudiante de Ingeniería Informática** en la Institución Universitaria de Envigado (IUE), 8 semestres aprobados · Envigado, Antioquia, Colombia.
-
-Me formo en desarrollo de software web y móvil, bases de datos, inteligencia artificial, análisis de datos y seguridad informática. Me gusta construir aplicaciones completas: frontend, backend, pruebas automatizadas y despliegue con CI/CD.
-
-**Busco práctica profesional** para aplicar lo que sé y ganar experiencia en un equipo de tecnología.
-
 ---
 
 ## Proyectos destacados
