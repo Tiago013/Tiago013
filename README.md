@@ -1,33 +1,54 @@
-# Hola, soy Santiago Echeverri 👋
+# Hola, soy Santiago Echeverri
 
-**Estudiante de Ingeniería Informática** en la Institución Universitaria de Envigado (IUE), 8 semestres aprobados · Envigado, Antioquia, Colombia 🇨🇴
+**Estudiante de Ingeniería Informática** en la Institución Universitaria de Envigado (IUE), 8 semestres aprobados · Envigado, Antioquia, Colombia.
 
 Me formo en desarrollo de software web y móvil, bases de datos, inteligencia artificial, análisis de datos y seguridad informática. Me gusta construir aplicaciones completas: frontend, backend, pruebas automatizadas y despliegue con CI/CD.
 
-🎯 **Busco práctica profesional** para aplicar lo que sé y ganar experiencia en un equipo de tecnología.
+**Busco práctica profesional** para aplicar lo que sé y ganar experiencia en un equipo de tecnología.
 
 ---
 
-## 🚀 Proyectos destacados
+## Proyectos destacados
 
-### 💊 [FARMAIA – CRM para farmacias](https://github.com/Tiago013/CRMFARMACIA) · [Demo](https://crmfarmacia.vercel.app)
+### [FARMAIA – CRM para farmacias](https://github.com/Tiago013/CRMFARMACIA) · [Demo](https://crmfarmacia.vercel.app)
 CRM y punto de venta para droguerías en Colombia: pacientes, inventario por vencimiento (FEFO), ventas, compras, proveedores, facturación, cierre de caja y analítica. Incluye un motor de IA que procesa el histórico de ventas para pronosticar la demanda, con frontend, backend y servicios de IA separados.
 
 `Next.js` `React` `TypeScript` `Python` `FastAPI` `Pandas` `Prophet` `Prisma` `PostgreSQL` `Docker` `Playwright`
 
-### 📄 [Aplicación Web Versionada – Gestor de documentos](https://github.com/Tiago013/SLAplicacionWebVersionada) · [Demo](https://aplicacion-web-versionada.onrender.com)
+<table>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/Tiago013/CRMFARMACIA/main/docs/screenshots/dashboard.jpg" alt="Dashboard de analítica" width="100%"></td>
+    <td><img src="https://raw.githubusercontent.com/Tiago013/CRMFARMACIA/main/docs/screenshots/pronostico.jpg" alt="Pronóstico de demanda con IA" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Dashboard de analítica</sub></td>
+    <td align="center"><sub>Pronóstico de demanda con IA</sub></td>
+  </tr>
+</table>
+
+### [Aplicación Web Versionada – Gestor de documentos](https://github.com/Tiago013/SLAplicacionWebVersionada) · [Demo](https://aplicacion-web-versionada.onrender.com)
 Guarda cada cambio de un documento como una versión con autor, fecha y comentario. Compara versiones línea a línea con un algoritmo propio y las restaura sin reescribir el historial. Autenticación con roles, permisos por usuario, protección CSRF y detección de ediciones simultáneas. **56 pruebas automatizadas** (100 % de cobertura en servicios) y pipeline de CI/CD que valida cada cambio y publica versiones e imágenes Docker.
 
 `C#` `.NET 10` `ASP.NET Core MVC` `EF Core` `ASP.NET Core Identity` `SQLite` `xUnit` `Docker` `GitHub Actions` `Render`
 
-### 💣 [Buscaminas](https://github.com/Tiago013/Buscaminas)
-Proyecto final de Programación Orientada a Objetos (2024): buscaminas con tres niveles de dificultad.
+<table>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/Tiago013/SLAplicacionWebVersionada/master/docs/capturas/historial.png" alt="Historial de versiones" width="100%"></td>
+    <td><img src="https://raw.githubusercontent.com/Tiago013/SLAplicacionWebVersionada/master/docs/capturas/comparacion.png" alt="Comparación línea a línea" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Historial de versiones</sub></td>
+    <td align="center"><sub>Comparación línea a línea</sub></td>
+  </tr>
+</table>
 
-`C#` `POO`
+### Otros proyectos
+
+- [Buscaminas](https://github.com/Tiago013/Buscaminas): proyecto final de Programación Orientada a Objetos (2024), buscaminas en C# con tres niveles de dificultad.
 
 ---
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 **Lenguajes**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
@@ -75,18 +96,18 @@ Proyecto final de Programación Orientada a Objetos (2024): buscaminas con tres 
 
 ---
 
-## 🌱 Áreas de interés
+## Áreas de interés
 
 | | |
 |---|---|
-| ⚙️ Desarrollo backend | 🗄️ Ingeniería de datos |
-| 🧩 Desarrollo full stack | 🔐 Ciberseguridad y seguridad de la información |
-| 🎨 Desarrollo frontend | ☁️ Cloud computing y DevOps |
-| 🤖 Inteligencia artificial y machine learning | 📊 Ciencia de datos y data analytics |
+| Desarrollo backend | Ingeniería de datos |
+| Desarrollo full stack | Ciberseguridad y seguridad de la información |
+| Desarrollo frontend | Cloud computing y DevOps |
+| Inteligencia artificial y machine learning | Ciencia de datos y data analytics |
 
 ---
 
-## 🎓 Formación
+## Formación
 
 - **Ingeniería Informática** — Institución Universitaria de Envigado (en curso, 8 semestres aprobados)
 - **Microsoft Power BI** — IUE, 2025
@@ -95,6 +116,6 @@ Proyecto final de Programación Orientada a Objetos (2024): buscaminas con tres 
 
 ---
 
-## 📫 Contacto
+## Contacto
 
 [![Email](https://img.shields.io/badge/Email-santiagoechevertip%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:santiagoechevertip@gmail.com)
