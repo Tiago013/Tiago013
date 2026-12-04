@@ -42,9 +42,12 @@ Guarda cada cambio de un documento como una versión con autor, fecha y comentar
   </tr>
 </table>
 
-### Otros proyectos
+### [Buscaminas](https://github.com/Tiago013/Buscaminas)
+Proyecto final de Programación Orientada a Objetos (2024): buscaminas de escritorio con tres niveles de dificultad, temporizador, banderillas con clic derecho y apertura automática de casillas vacías.
 
-- [Buscaminas](https://github.com/Tiago013/Buscaminas): proyecto final de Programación Orientada a Objetos (2024), buscaminas en C# con tres niveles de dificultad.
+`C#` `.NET 8` `Windows Forms` `POO`
+
+<img src="assets/buscaminas.png" alt="Buscaminas en dificultad fácil" width="60%">
 
 ---
 
