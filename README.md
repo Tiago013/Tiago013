@@ -42,6 +42,11 @@ Guarda cada cambio de un documento como una versión con autor, fecha y comentar
   </tr>
 </table>
 
+### [DriveWise – Gestión integral del vehículo](https://github.com/jhraldo/drivewise_app) · Proyecto colaborativo
+Aplicación móvil para gestionar vehículos desde un solo lugar: gastos, combustible, mantenimientos, documentos y SOAT, con recordatorios y notificaciones de vencimiento. Combina Cloud Firestore y SQLite para funcionar sin conexión, y consulta llamados a revisión con la API de NHTSA. Organizada con Clean Architecture y MVVM. Desarrollada en equipo de tres personas para la asignatura de Programación Móvil.
+
+`Flutter` `Dart` `Firebase Authentication` `Cloud Firestore` `SQLite` `Clean Architecture` `MVVM`
+
 ### [Buscaminas](https://github.com/Tiago013/Buscaminas)
 Proyecto final de Programación Orientada a Objetos (2024): buscaminas de escritorio con tres niveles de dificultad, temporizador, banderillas con clic derecho y apertura automática de casillas vacías.
 
