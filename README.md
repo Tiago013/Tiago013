@@ -97,6 +97,19 @@ Aplicación móvil para gestionar vehículos desde un solo lugar: gastos, combus
 
 `Flutter` `Dart` `Firebase Authentication` `Cloud Firestore` `SQLite` `Clean Architecture` `MVVM`
 
+<table>
+  <tr>
+    <td align="center"><img src="https://raw.githubusercontent.com/jhraldo/drivewise_app/main/docs/capturas/tema_oscuro.png" alt="Inicio en tema oscuro" width="220"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/jhraldo/drivewise_app/main/docs/capturas/mi_vehiculo.png" alt="Mi vehículo" width="220"></td>
+    <td align="center"><img src="https://raw.githubusercontent.com/jhraldo/drivewise_app/main/docs/capturas/mantenimiento.png" alt="Mantenimiento" width="220"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub>Inicio (tema oscuro)</sub></td>
+    <td align="center"><sub>Mi vehículo</sub></td>
+    <td align="center"><sub>Mantenimiento</sub></td>
+  </tr>
+</table>
+
 ### [Buscaminas](https://github.com/Tiago013/Buscaminas)
 Proyecto final de Programación Orientada a Objetos (2024): buscaminas de escritorio con tres niveles de dificultad, temporizador, banderillas con clic derecho y apertura automática de casillas vacías.
 
